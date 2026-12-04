@@ -1243,5 +1243,10 @@
         "previous_earliest_date": "2026-01-14",
         "new_earliest_date": "2026-01-14",
         "today_date": "2026-12-03"
+    },
+    {
+        "previous_earliest_date": "2026-01-14",
+        "new_earliest_date": "2026-01-17",
+        "today_date": "2026-12-04"
     }
 ]
